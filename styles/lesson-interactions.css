@@ -1,0 +1,95 @@
+.diagram-node {
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+
+.diagram-node:hover,
+.diagram-node-selected {
+  border-color: var(--mint);
+  box-shadow: 0 0 18px rgba(73, 222, 193, .1);
+  transform: translateY(-2px);
+}
+
+.diagram-node:focus-visible {
+  outline: 2px solid var(--mint);
+  outline-offset: 3px;
+}
+
+.diagram-selection {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: baseline;
+  gap: 5px 9px;
+  margin-top: 12px;
+  padding: 9px 10px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--panel-soft);
+}
+
+.diagram-selection > span {
+  color: var(--mint);
+  font-family: 'DM Mono', monospace;
+  font-size: 7px;
+}
+
+.diagram-selection strong {
+  font-size: 9px;
+}
+
+.diagram-selection p {
+  grid-column: 2;
+  margin: 0;
+  color: var(--muted);
+  font-size: 8px;
+  line-height: 1.5;
+}
+
+.lesson-progress-loading {
+  padding-top: 40px;
+  color: var(--muted);
+}
+
+.lesson-lock-page {
+  max-width: 700px;
+  margin: 36px auto;
+}
+
+.lesson-lock-page h1 {
+  margin: 10px 0;
+  font-size: clamp(26px, 4vw, 38px);
+}
+
+.lesson-lock-page > p {
+  max-width: 550px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.lesson-lock-card {
+  margin: 24px 0 16px;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.lesson-lock-card h2 {
+  margin: 8px 0;
+  font-size: 19px;
+}
+
+.lesson-lock-card p {
+  margin: 0 0 16px;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.lesson-next-locked {
+  color: var(--quiet);
+  font-size: 9px;
+}

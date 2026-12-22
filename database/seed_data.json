@@ -1,0 +1,29 @@
+{
+  "quotes": [
+    { "text": "The best way to learn AI is to build tiny broken things until they become unstoppable.", "author": "AI Engineer Academy" },
+    { "text": "Attention is all you need — both in transformers and in deliberate practice.", "author": "Adapted from Vaswani et al." },
+    { "text": "Start with a 12-year-old's intuition. Earn the PhD's precision.", "author": "Academy Mantra" },
+    { "text": "Models impress in notebooks; reliable systems win in production.", "author": "MLOps Rule #1" },
+    { "text": "Every gradient step matters — ship one lesson every day.", "author": "Daily Streak Philosophy" }
+  ],
+  "achievements": [
+    { "id": "first_step", "title": "First Spark", "description": "Complete your very first lesson.", "icon": "zap", "xpBonus": 100, "requirement": "1 lesson" },
+    { "id": "python_tamer", "title": "Code Runner", "description": "Execute code inside the interactive playground.", "icon": "terminal", "xpBonus": 75, "requirement": "Run code" },
+    { "id": "foundation_5", "title": "Core Builder", "description": "Complete 5 foundational lessons.", "icon": "layers", "xpBonus": 250, "requirement": "5 lessons" },
+    { "id": "ml_explorer", "title": "Model Trainer", "description": "Complete 10 lessons including Machine Learning.", "icon": "brain", "xpBonus": 400, "requirement": "10 lessons" },
+    { "id": "llm_architect", "title": "LLM Architect", "description": "Reach Transformers, LLMs, and RAG mastery.", "icon": "cpu", "xpBonus": 600, "requirement": "LLM track" },
+    { "id": "first_project", "title": "Ship It!", "description": "Complete your first hands-on portfolio project.", "icon": "rocket", "xpBonus": 300, "requirement": "1 project" },
+    { "id": "builder_5", "title": "Portfolio Pro", "description": "Complete 5 real-world AI projects.", "icon": "award", "xpBonus": 700, "requirement": "5 projects" },
+    { "id": "streak_3", "title": "Consistent Mind", "description": "Keep a 3-day learning streak alive.", "icon": "flame", "xpBonus": 150, "requirement": "3-day streak" },
+    { "id": "note_taker", "title": "Knowledge Keeper", "description": "Save a personal study note or bookmark.", "icon": "bookmark", "xpBonus": 50, "requirement": "Save note" },
+    { "id": "graduate", "title": "AI Engineer", "description": "Finish all 23 tracks and unlock your certificate.", "icon": "trophy", "xpBonus": 1500, "requirement": "23 lessons" }
+  ],
+  "sampleIplDataset": [
+    { "team": "CSK", "matches": 14, "wins": 9, "runs": 2418, "wickets": 89, "nrr": 0.65 },
+    { "team": "MI", "matches": 14, "wins": 8, "runs": 2512, "wickets": 84, "nrr": 0.14 },
+    { "team": "RCB", "matches": 14, "wins": 7, "runs": 2380, "wickets": 78, "nrr": 0.31 },
+    { "team": "KKR", "matches": 14, "wins": 10, "runs": 2596, "wickets": 96, "nrr": 1.12 },
+    { "team": "RR", "matches": 14, "wins": 9, "runs": 2444, "wickets": 88, "nrr": 0.42 },
+    { "team": "SRH", "matches": 14, "wins": 8, "runs": 2610, "wickets": 81, "nrr": 0.58 }
+  ]
+}

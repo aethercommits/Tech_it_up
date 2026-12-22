@@ -1,0 +1,27 @@
+import { Flashcard } from '@/utils/types';
+
+export const FLASHCARDS: Flashcard[] = [
+  { id: 'memory-ram', topic: 'Computer basics', track: 'foundations', front: 'What kind of memory is RAM, and what happens when power is turned off?', back: 'RAM is fast, temporary working memory. Its contents disappear when power is off; SSD storage keeps files long term.' },
+  { id: 'memory-gpu', topic: 'Computer basics', track: 'foundations', front: 'Why are GPUs useful for neural network training?', back: 'They perform many similar math operations in parallel, which suits the matrix multiplications used by neural networks.' },
+  { id: 'python-list', topic: 'Python', track: 'foundations', front: 'When should you use a Python list?', back: 'Use a list for an ordered collection of items you may want to add, remove, or process one by one.' },
+  { id: 'python-dict', topic: 'Python', track: 'foundations', front: 'What does a Python dictionary store?', back: 'It maps unique keys to values, such as a user profile’s “name” and “role” fields.' },
+  { id: 'git-branch', topic: 'Git', track: 'foundations', front: 'Why create a Git branch?', back: 'A branch lets you develop an isolated idea without changing the shared main line until it is reviewed and merged.' },
+  { id: 'math-gradient', topic: 'Math', track: 'data', front: 'What does a gradient tell a training algorithm?', back: 'It points toward the direction where a function changes fastest; gradient descent steps in the opposite direction to reduce loss.' },
+  { id: 'numpy-array', topic: 'NumPy', track: 'data', front: 'Why use a NumPy array instead of a Python list for numerical work?', back: 'Arrays store uniform numeric data compactly and run vectorized operations efficiently.' },
+  { id: 'pandas-frame', topic: 'Pandas', track: 'data', front: 'What is a DataFrame?', back: 'A labeled two-dimensional table with rows and columns, useful for filtering, cleaning, joining, and summarizing data.' },
+  { id: 'ml-overfit', topic: 'Machine learning', track: 'ml', front: 'What is overfitting?', back: 'The model memorizes quirks in training examples and performs poorly on new data. A held-out test set helps reveal it.' },
+  { id: 'ml-leakage', topic: 'Machine learning', track: 'ml', front: 'What is data leakage?', back: 'Information from outside the training-only boundary sneaks into model building or evaluation, making reported performance too optimistic.' },
+  { id: 'dl-backprop', topic: 'Deep learning', track: 'ml', front: 'What does backpropagation do?', back: 'It calculates how each model parameter contributed to the loss so an optimizer can update weights to improve predictions.' },
+  { id: 'cv-pixel', topic: 'Computer vision', track: 'ml', front: 'How does a basic vision model represent a color image?', back: 'As a grid of pixel values with channels—commonly red, green, and blue—for each location.' },
+  { id: 'nlp-token', topic: 'NLP', track: 'ml', front: 'What is a token in a language model?', back: 'A token is a piece of text—sometimes a whole word, part of a word, or punctuation—that the model processes.' },
+  { id: 'transformer-attention', topic: 'Transformers', track: 'genai', front: 'What does self-attention help a transformer do?', back: 'It lets each token weigh useful information from other tokens in its context.' },
+  { id: 'llm-hallucination', topic: 'LLMs', track: 'genai', front: 'Why can a fluent LLM answer still be wrong?', back: 'It predicts plausible text from learned patterns; fluency does not guarantee factual grounding. Check evidence and uncertainty.' },
+  { id: 'rag-retrieval', topic: 'RAG', track: 'genai', front: 'Why retrieve passages before generating an answer?', back: 'Relevant retrieved evidence can ground an answer in current, trusted documents and provide citations.' },
+  { id: 'agent-approval', topic: 'AI agents', track: 'genai', front: 'When should an agent ask a human before acting?', back: 'Before consequential, external, irreversible, or uncertain actions such as sending, deleting, purchasing, or publishing.' },
+  { id: 'sql-parameter', topic: 'Databases', track: 'systems', front: 'Why use parameterized SQL queries?', back: 'They keep user input separate from query structure, preventing input from being interpreted as executable SQL.' },
+  { id: 'api-contract', topic: 'Backend', track: 'systems', front: 'What is an API contract?', back: 'A documented agreement for request shape, response shape, validation, errors, and behavior between a client and service.' },
+  { id: 'frontend-state', topic: 'Frontend', track: 'systems', front: 'Why model loading and error states explicitly in a UI?', back: 'Users need clear feedback during latency and a useful recovery path when a request fails.' },
+  { id: 'cloud-budget', topic: 'Cloud', track: 'systems', front: 'What is one useful cloud cost control for an early project?', back: 'Set a budget alert and track resource usage; also shut down unused development resources.' },
+  { id: 'deployment-rollback', topic: 'Deployment', track: 'systems', front: 'Why plan a rollback before deployment?', back: 'A rollback quickly restores a known healthy version when a release causes errors or unacceptable behavior.' },
+  { id: 'portfolio-evaluation', topic: 'Portfolio', track: 'career', front: 'What makes an AI portfolio project convincing?', back: 'A reproducible demo, clear baseline, measured evaluation, architecture and setup notes, and honest limitations.' },
+];

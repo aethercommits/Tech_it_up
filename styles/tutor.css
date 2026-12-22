@@ -1,0 +1,67 @@
+.tutor-modes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 10px 0 7px;
+}
+
+.tutor-modes button {
+  padding: 6px 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--muted);
+  background: var(--panel);
+  font-size: 8px;
+  cursor: pointer;
+}
+
+.tutor-modes button:hover,
+.tutor-modes .tutor-mode-active {
+  border-color: rgba(73, 222, 193, .35);
+  color: var(--mint);
+  background: var(--mint-soft);
+}
+
+.chat-bubble + .chat-bubble {
+  margin-top: 8px;
+}
+
+.chat-user-bubble {
+  margin-left: auto;
+  border-color: rgba(73, 222, 193, .18);
+  color: var(--text);
+  background: var(--mint-soft);
+  white-space: normal;
+}
+
+.tutor-bubble p:first-child {
+  margin-top: 0;
+}
+
+.tutor-bubble p:last-child {
+  margin-bottom: 0;
+}
+
+.tutor-bubble ul,
+.tutor-bubble ol {
+  padding-left: 17px;
+}
+
+.tutor-bubble pre {
+  overflow-x: auto;
+  padding: 8px;
+  border-radius: 6px;
+  background: var(--page);
+}
+
+.tutor-bubble code {
+  font-family: 'DM Mono', 'JetBrains Mono', monospace;
+  font-size: .92em;
+}
+
+.tutor-input-form .tutor-code-input {
+  min-height: 76px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--mono);
+}
